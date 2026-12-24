@@ -1,0 +1,9 @@
+services:
+  dev:
+    image: cpp-course-vim
+    build:
+      context: ~/cpp-vim
+    volumes:
+      - ~/.docker_aliases:/home/dev/.bash_aliases:ro
+      - ~/.docker_aliases:/home/dev/.bash_aliases:ro
+      - ~/.vimrc:/home/dev/.vimrc:ro
